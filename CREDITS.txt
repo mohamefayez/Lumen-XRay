@@ -1,0 +1,12 @@
+﻿3D skull, jaw, teeth, arm and wrist (skull.npz, arm.npz and preview.png)
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+Source meshes from https://github.com/olivercase/body_parts_3d_api/tree/main/meshes
+Adaptations include selection of 22 skull bones, 28 teeth and 11 arm and wrist bones, coordinate conversion, assembly,
+jaw, elbow and wrist rigging, face proportion adjustment and custom X-ray shading. For visual effects only.
+
+Face, hand and pose tracking models from Google MediaPipe
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task

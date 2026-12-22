@@ -1,0 +1,9 @@
+.venv/
+runtime/
+__pycache__/
+*.py[cod]
+*.log
+.env
+*.mp4
+*.avi
+*.mov
